@@ -1,0 +1,80 @@
+.era-btn {
+    width: 500px;
+    height: 150px;
+    font-size: 40px;
+    text-align: center;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    /* Matn va strelka orasidagi masofa */
+    padding: 12px 24px;
+    background-color: #d7ccc8;
+    /* Sizning sahifangiz rangiga mos */
+    border: none;
+    border-radius: 8px;
+    font-family: 'Arial', sans-serif;
+    font-weight: bold;
+    color: #5d4037;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.era-btn:hover {
+    background-color: #c5b3ac;
+}
+
+.arrow {
+    font-size: 18px;
+    transition: transform 0.3s ease;
+}
+
+/* Tugmani bosganda strelka biroz o'ngga siljiydi */
+.era-btn:hover .arrow {
+    transform: translateX(5px);
+}
+
+.logo {
+    font-size: 55px;
+    letter-spacing: 13px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #994c3d;
+}
+
+.header{
+    margin-left: 500px;
+    margin-top: 100px;
+}
+
+@media (max-width: 1024px) {
+    .era-btn {
+        width: 380px;
+        height: 130px;
+        font-size: 32px;
+    }
+
+    .header {
+        margin-top: 100px;
+    }
+}
+
+/* ===== 📱 MOBILE ===== */
+@media (max-width: 600px) {
+    .era-btn {
+        width: 90%;
+        height: 110px;
+        font-size: 24px;
+        border-radius: 12px;
+        margin-top: 120px;
+    }
+
+    .arrow {
+        font-size: 16px;
+    }
+
+    .header {
+        margin-top: 80px;
+        margin-left: 0;
+        display: flex;
+        justify-content: center;
+    }
+}
